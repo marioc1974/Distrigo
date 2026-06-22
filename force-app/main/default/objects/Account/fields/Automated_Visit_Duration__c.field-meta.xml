@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Automated_Visit_Duration__c</fullName>
+    <label>Automated Visit Duration</label>
+    <type>Number</type>
+    <precision>3</precision>
+    <scale>0</scale>
+    <externalId>false</externalId>
+    <unique>false</unique>
+    <formula>IF(
+  ISPICKVAL(Potential__c, "A") &amp;&amp; ISPICKVAL(Visit_Frequency__c, "Weekly") &amp;&amp; ISPICKVAL(Performance__c, "1"),
+  120,
+  IF(
+    ISPICKVAL(Potential__c, "C") &amp;&amp; ISPICKVAL(Performance__c, "3") &amp;&amp; ISPICKVAL(Visit_Frequency__c, "Yearly"),
+    IF(
+      ISPICKVAL(Customer_Type__c, "Authorised Repairers") ||
+      ISPICKVAL(Customer_Type__c, "Bodyshops") ||
+      ISPICKVAL(Customer_Type__c, "Independent Motor Technicians (IMTs)"),
+      30,
+      60
+    ),
+    60
+  )
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+</CustomField>

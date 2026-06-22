@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Customer_Type__c</fullName>
+    <label>Customer Type</label>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>false</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Authorised Repairers</fullName>
+                <default>false</default>
+                <label>Authorised Repairers</label>
+            </value>
+            <value>
+                <fullName>Bodyshops</fullName>
+                <default>false</default>
+                <label>Bodyshops</label>
+            </value>
+            <value>
+                <fullName>Independent Motor Technicians (IMTs)</fullName>
+                <default>false</default>
+                <label>Independent Motor Technicians (IMTs)</label>
+            </value>
+            <value>
+                <fullName>Fleets &amp; Fleet Management Companies</fullName>
+                <default>false</default>
+                <label>Fleets &amp; Fleet Management Companies</label>
+            </value>
+            <value>
+                <fullName>Eurorepar Car Service Centers</fullName>
+                <default>false</default>
+                <label>Eurorepar Car Service Centers</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>
